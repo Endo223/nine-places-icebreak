@@ -318,7 +318,7 @@ function renderLobby(){
 }
 function cardFor(id){return cards.find(c=>c.id===id);}
 function cardMark(id){const symbol=state.marks?.[id];return symbol?`<span class="card-note" aria-hidden="true">${esc(symbol)}</span>`:'';}
-function markingTools(){const symbol=state.marks?.[selected]||'';return `<div class="marktools" aria-label="カードの印"><span class="mark-label">${selected?`<strong>${esc(cardFor(selected).name)}</strong>の印`:'カードを選んで印を付ける'}</span><div class="markbuttons">${['〇','▲','◎',''].map(m=>`<button class="secondary markbutton" data-mark="${m}" aria-label="${m?'印を'+m+'にする':'印を外す'}" aria-pressed="${!!selected&&symbol===m}" ${selected?'':'disabled'}>${m||'なし'}</button>`).join('')}</div><span class="mark-help">印はチーム全員に共有されます。</span></div>`;}
+function markingTools(){const symbol=state.marks?.[selected]||'';return `<div class="marktools" aria-label="カードの印"><span class="mark-label">${selected?`<strong>${esc(cardFor(selected).name)}</strong>の印`:'カードを選んで印を付ける'}</span><div class="markbuttons">${['◎','〇','▲',''].map(m=>`<button class="secondary markbutton" data-mark="${m}" aria-label="${m?'印を'+m+'にする':'印を外す'}" aria-pressed="${!!selected&&symbol===m}" ${selected?'':'disabled'}>${m||'なし'}</button>`).join('')}</div><span class="mark-help">印はチーム全員に共有されます。</span></div>`;}
 function renderGame(){
   const s=state,done=s.phase==='finished',isHost=s.me===s.host,me=s.players.find(p=>p.id===s.me),leader=s.players.find(p=>p.id===s.leader);
   if(done)selected=null;
