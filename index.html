@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="ja">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#214c40"><title>9つの場所と1通の手紙｜オンライン</title><meta name="description" content="声でヒントをつなぎ、みんなでひとつの地図をつくる協力ゲーム。2〜6人でオンラインテスト。"><style>:root{font-family:'Yu Gothic UI','Hiragino Kaku Gothic ProN',Meiryo,sans-serif;color:#1c3630;background:#f5f7f5;font-size:16px;line-height:1.7;font-synthesis:none;--green:#214c40;--ink:#1c3630;--muted:#67766f;--border:#dce4df;--gold:#edbd55;--red:#a94239}*{box-sizing:border-box}body{margin:0}button,input,select{font:inherit}button,a,input,select{-webkit-tap-highlight-color:transparent}button{border:1px solid var(--green);border-radius:10px;background:var(--green);color:white;padding:11px 20px;cursor:pointer;font-weight:700;transition:background .15s,transform .15s}button:hover:not(:disabled){background:#346354}button:active:not(:disabled){transform:translateY(1px)}button:disabled{cursor:default;opacity:.45}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #d99c26;outline-offset:3px}button.secondary{background:white;color:var(--green);border-color:var(--border)}button.secondary:hover{background:#eef3ee}button.danger{background:#fff0ec;color:var(--red);border-color:#ebcfc7}button.small{padding:6px 12px;font-size:.875rem}a{color:var(--green)}input,select{padding:12px 14px;border:1px solid #cbd7cf;border-radius:9px;background:white;color:var(--ink);width:100%;min-width:0}label{display:block;font-size:.875rem;font-weight:700;margin:16px 0 6px}small{font-size:.875rem}.topbar{min-height:88px;padding:18px max(24px,calc((100vw - 1440px)/2));display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--border);background:white;gap:20px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;font-size:1rem;line-height:1.4}.brand small{display:block;font-size:.6875rem;letter-spacing:.15em;font-weight:600;color:var(--muted);margin-top:6px}.brandmark{background:var(--green);color:white;width:44px;height:44px;border-radius:13px;display:grid;place-items:center;font-size:1.6rem}.connection{font-size:.875rem;color:var(--muted)}.connection.offline{color:var(--red)}main{max-width:1440px;margin:auto;padding:32px 32px 48px}h1,h2,h3,p{margin-top:0}h1{font-size:2.7rem;letter-spacing:.01em;line-height:1.45;margin-bottom:20px}h2{font-size:1.35rem;line-height:1.5;margin-bottom:14px}h3{font-size:1rem;margin-bottom:8px}p{margin-bottom:14px}.eyebrow{color:var(--green);font-weight:800;letter-spacing:.13em;font-size:.75rem;margin-bottom:18px}.muted{color:var(--muted);font-size:.875rem}.badge{display:inline-block;border:1px solid var(--border);border-radius:6px;padding:3px 9px;background:#f5f8f4;font-size:.75rem;font-weight:700;white-space:nowrap}.landing{display:grid;grid-template-columns:1.1fr 1fr;gap:70px;align-items:center;max-width:1140px;margin:34px auto}.intro{padding-bottom:18px}.intro .lead{font-size:1.05rem;color:#586b60;line-height:2}.mini-map{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;width:290px;margin-top:32px;transform:rotate(-3deg)}.mini-map span{height:77px;border:1px solid #cbd7cf;border-radius:12px;background:#e8efe7;display:flex;align-items:center;justify-content:center;font-size:1.75rem;box-shadow:0 4px 0 #dfe5dc}.mini-map span:nth-child(2n){background:white}.mini-map span:nth-child(5){background:var(--green);color:var(--gold)}.formcard,.panel{background:white;border:1px solid var(--border);border-radius:18px;padding:26px}.formcard{box-shadow:0 14px 50px #1c363009}.tabs{display:flex;gap:8px;background:#eff3ef;padding:5px;border-radius:11px;margin-bottom:22px}.tabs button{flex:1;border:0;background:transparent;color:var(--muted);padding:9px 8px;font-size:.875rem}.tabs button.active{background:white;color:var(--green);box-shadow:0 2px 5px #1632260b}.full{width:100%;margin-top:22px}.textbutton{background:transparent;border:0;color:var(--green);padding:8px 0;text-decoration:underline;font-size:.875rem}.textbutton:hover:not(:disabled){background:transparent}.landingfoot{grid-column:1/-1;display:flex;gap:28px;justify-content:center;border-top:1px solid var(--border);padding-top:24px;color:var(--muted);font-size:.875rem}.formerror{padding:10px 12px;color:var(--red);background:#fff0ec;border-radius:8px;font-size:.875rem;margin-top:14px}.lobby{max-width:1040px;margin:20px auto}.lobbyheading{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-bottom:24px}.lobbyheading h1{font-size:2rem;margin-bottom:6px}.roomcode{font-size:1.7rem;letter-spacing:.17em;font-weight:800;white-space:nowrap}.lobbygrid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.players{list-style:none;padding:0;margin:12px 0}.players li{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid #edf1ed}.avatar{width:34px;height:34px;border-radius:50%;background:#e7eee7;display:grid;place-items:center;flex-shrink:0;font-weight:700;font-size:.875rem}.playername{flex:1;overflow-wrap:anywhere}.players li:last-child{border-bottom:0}.invite{padding:20px;background:#edf3ec;border-radius:12px;margin-bottom:20px}.invite p{font-size:.875rem;margin-top:8px}.actions{display:flex;align-items:center;justify-content:flex-end;gap:10px;flex-wrap:wrap}.callout{background:#fff8e6;border:1px solid #f0dfac;padding:12px 15px;border-radius:9px;font-size:.875rem}.roomhead{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:24px}.roomhead h1{font-size:1.65rem;margin:0 0 4px}.headinfo{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.timer{font-size:1.75rem;font-variant-numeric:tabular-nums;letter-spacing:.04em;font-weight:800;line-height:1.1}.timer.urgent{color:var(--red)}.timerlabel{font-size:.75rem;color:var(--muted);text-align:right;margin-top:6px}.gamegrid{display:grid;grid-template-columns:minmax(240px,300px) minmax(360px,1fr) 248px;gap:22px;align-items:start}.hintpanel{background:var(--green);color:white;padding:22px;border-radius:17px}.hintpanel .muted{color:#c2d5c8}.hintpanel h2{font-size:1.15rem}.hintcard{background:#fffef9;border-radius:11px;padding:18px;color:var(--ink);margin-top:14px;box-shadow:0 5px 0 #17382f}.hintcard .hintnum{font-size:.75rem;color:#657367;font-weight:800;margin-bottom:8px}.hintcard p{margin:0;font-size:1rem;line-height:1.9}.hintfoot{color:#d5e1d7;font-size:.8125rem;margin:20px 0 0}.leader{display:flex;align-items:start;gap:9px;background:#fdf4d8;border-radius:10px;color:#69501d;padding:12px 14px;margin-bottom:16px;font-size:.875rem}.leader .star{font-size:1.4rem;line-height:1.3}.mapsection{min-width:0}.maptoolbar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}.maptoolbar h2{margin:0;font-size:1.05rem}.compass{font-size:.8125rem;color:var(--muted);text-align:center;line-height:1.5}.north{font-weight:800;color:var(--green)}.board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:14px;border-radius:18px;background:#e2e9df;border:1px solid #d7dfd2}.cell{aspect-ratio:1;min-height:116px;min-width:0;position:relative;background:#f6f8f3;border:1px dashed #bbc9b6;border-radius:11px;color:var(--ink);padding:18px 4px 8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;line-height:1.5;transition:box-shadow .15s,background .15s}.cell:hover:not(:disabled){background:#fefdf4}.cell.filled{background:white;border-style:solid;border-color:#d2ddcb;box-shadow:0 3px 0 #c7d2bf}.cell.selected{outline:3px solid #c58a19;outline-offset:0;background:#fff6d7}.cellnum{position:absolute;top:6px;left:10px;font-size:.75rem;color:#7a8977;font-weight:600}.cellicon{font-size:2rem;line-height:1.3}.cellname{font-size:.875rem;font-weight:800;overflow-wrap:anywhere}.emptytext{font-size:.75rem;font-weight:400;color:#80907b}.selectionbar{display:flex;gap:10px;align-items:center;justify-content:space-between;min-height:58px;padding:12px 2px;font-size:.8125rem;color:var(--muted)}.selectionbar strong{color:#8c6316}.selectionbar button{padding:5px 10px;font-size:.75rem}.tray{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.card{min-width:0;border:1px solid #d4ddd2;border-radius:10px;padding:10px 5px;background:white;color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;line-height:1.6;box-shadow:0 3px 0 #e3e9df}.card .cellicon{font-size:1.4rem}.card:hover:not(:disabled){background:#f5f8f1}.card.selected{background:#fff4ce;border-color:#c58a19;outline:2px solid #c58a19;outline-offset:0}.sidepanel{padding:20px;border-radius:15px}.sidepanel+.sidepanel{margin-top:16px}.sidepanel h2{font-size:1rem}.sidepanel .players li{font-size:.875rem;padding:8px 0}.sidepanel .avatar{width:28px;height:28px;font-size:.75rem}.hintbuttons{display:flex;gap:7px}.hintbuttons button{padding:8px 0;flex:1;font-size:.875rem}.special{font-size:.875rem;background:#fff7de;border-radius:9px;padding:12px;margin-top:12px}.special strong{font-size:.75rem;color:#846525;display:block;margin-bottom:5px}.activity{padding-left:0;list-style:none;font-size:.8125rem;color:var(--muted);margin:0}.activity li{border-top:1px solid #e9eee7;padding:9px 0;overflow-wrap:anywhere}.activity b{color:var(--green);font-weight:600}.details{margin-top:18px;font-size:.875rem;color:var(--muted)}summary{cursor:pointer}.glossary{background:white;border:1px solid var(--border);border-radius:12px;padding:14px 18px;margin-top:16px;font-size:.8125rem;line-height:1.9}.glossary p{margin:0}.footactions{display:flex;justify-content:space-between;gap:16px;align-items:center;margin-top:22px}.footactions p{margin:0;font-size:.8125rem;color:var(--muted)}.correct{border:2px solid #43885b!important}.incorrect{border:2px solid #c9856a!important;background:#fff8f2!important}.mark{position:absolute;right:7px;top:5px;font-size:.8125rem;font-weight:800}.correct .mark{color:#43885b}.incorrect .mark{color:#b45843}.scorebox{background:var(--green);color:white;border-radius:15px;padding:22px;text-align:center;margin-bottom:18px}.score{font-size:3.2rem;font-weight:800;line-height:1.3}.score small{font-size:1.15rem;color:#c3d5c6}.scorebreakdown{font-size:.875rem;color:#d0dfd0;margin-top:10px}.resulttitle{font-size:1.15rem;margin-bottom:8px}.answername{font-size:.6875rem;color:#a05138}.scorebox p{margin:0}.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#173d33;color:white;border:1px solid #8aa193;border-radius:12px;padding:13px 22px;z-index:20;box-shadow:0 8px 30px #16322625;max-width:90vw;font-size:.875rem;pointer-events:none}.toast.error{background:#823c33}dialog{border:1px solid var(--border);border-radius:18px;box-shadow:0 20px 100px #0c302c33;max-width:min(630px,92vw);width:100%;max-height:85dvh;padding:28px;color:var(--ink)}dialog::backdrop{background:#0c28276b}.dialogtop{display:flex;justify-content:space-between;align-items:start;gap:20px}.iconbutton{border:0;background:#edf1ec;color:var(--ink);padding:0;width:32px;height:32px;font-size:1.4rem;line-height:1}.rulesbody{font-size:.9375rem}.rulesbody ol{padding-left:24px}.rulesbody li{margin-bottom:12px}.rulesbody h3{margin-top:24px}.rulesbody dl{display:grid;grid-template-columns:50px 1fr;gap:8px}.rulesbody dt{font-weight:700}.rulesbody dd{margin:0}#confirmDialog{max-width:460px}#confirmDialog p{white-space:pre-line;line-height:1.9}.manual-link{display:block;overflow-wrap:anywhere;padding:10px;background:#f5f7f4;border-radius:8px;font-size:.875rem}.loading{padding:80px 20px;text-align:center;color:var(--muted)}[hidden]{display:none!important}@media(min-width:1500px){.gamegrid{grid-template-columns:300px minmax(420px,1fr) 270px}.cell{min-height:142px}}@media(max-width:1150px){.gamegrid{grid-template-columns:250px minmax(340px,1fr)}.rightside{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:16px}.sidepanel+.sidepanel{margin-top:0}.landing{gap:35px}h1{font-size:2.2rem}}@media(max-width:760px){.topbar{min-height:72px;padding:14px 18px}.brand{font-size:.875rem}.brandmark{width:37px;height:37px;font-size:1.3rem}.brand small{font-size:.625rem}.connection{font-size:.75rem;max-width:100px;text-align:right}main{padding:20px 16px 34px}.landing{grid-template-columns:1fr;gap:22px;margin:10px auto}.intro{padding:4px 2px}.intro h1{font-size:2rem;margin-bottom:14px}.intro .lead{font-size:.9375rem}.mini-map{display:none}.eyebrow{margin-bottom:12px}.formcard,.panel{padding:20px}.landingfoot{gap:10px;justify-content:space-between;font-size:.75rem;padding-top:18px;flex-wrap:wrap}.lobbyheading{align-items:start;flex-direction:column;gap:10px}.lobbyheading h1{font-size:1.6rem}.lobbygrid{grid-template-columns:1fr}.roomhead{align-items:flex-start;gap:8px}.roomhead h1{font-size:1.25rem}.roomhead .muted{font-size:.75rem}.timer{font-size:1.4rem}.gamegrid{display:flex;flex-direction:column;gap:18px}.hintpanel,.mapsection,.rightside{width:100%}.hintpanel{padding:18px}.hintpanel h2{margin-bottom:8px}.hintcard{padding:14px;margin-top:10px;box-shadow:none}.hintcard p{font-size:.9375rem}.hintfoot{margin-top:12px;font-size:.75rem}.hintpanel .leader{margin-bottom:12px}.leader{font-size:.8125rem}.rightside{display:grid;grid-template-columns:1fr}.board{padding:11px;gap:8px}.cell{min-height:104px;aspect-ratio:1.1}.cellname{font-size:.8125rem}.cellicon{font-size:1.8rem}.card .cellname{font-size:.8125rem}.footactions{align-items:start;flex-direction:column}.footactions button{width:100%}.sidepanel{padding:18px}.sidepanel .players{display:flex;flex-wrap:wrap;gap:5px 14px}.sidepanel .players li{border:0;flex-basis:45%}.headinfo{gap:6px}.headinfo .badge{font-size:.6875rem}.score{font-size:2.8rem}.glossary{padding:12px}.formcard .muted{font-size:.8125rem}dialog{padding:22px}.answername{font-size:.625rem}}
+
+.cell:disabled{opacity:1}
+.badge,.brand small,.hintcard .hintnum,.cellnum,.special strong{font-size:.875rem}
+.answername{font-size:.75rem}
+@media(max-width:760px){.brand small{font-size:.6875rem}.answername{font-size:.6875rem}.headinfo .badge{font-size:.75rem}}
+
+.cell:disabled{opacity:1}.badge{font-size:.875rem}.brand small{font-size:.75rem}</style></head>
+<body><header class="topbar"><a class="brand" href="" aria-label="トップへ"><span class="brandmark">✉</span><span>9つの場所と1通の手紙<small>ONLINE PLAY ROOM</small></span></a><div id="connection" class="connection">オンライン・テスト版</div></header><main id="app"></main><div id="toast" class="toast" role="status" aria-live="polite" hidden></div><dialog id="confirmDialog"><form method="dialog"><h2 id="confirmTitle"></h2><p id="confirmText"></p><div class="actions"><button value="cancel" class="secondary">やめる</button><button value="ok" id="confirmOk">決定する</button></div></form></dialog><dialog id="rulesDialog"><div class="dialogtop"><h2>遊び方とことばの確認</h2><button id="closeRules" class="iconbutton" aria-label="閉じる">×</button></div><div class="rulesbody"><p>みんなが持っているヒントを組み合わせて、9つの場所を地図に置きましょう。1部屋が1チームです。</p><ol><li>通話をつなぎ、同じ部屋に2〜6人で入ります。資料どおりの人数は5〜6人です。</li><li>自分のヒントは自分の画面だけに表示されます。カードや画面を見せず、声で情報を伝えます。</li><li>カードを選び、地図のマスを押して置きます。置いてあるカードの移動・入れ替えは誰でもできます。</li><li>困ったらチーム全員で相談して、番号だけが見える追加ヒントを購入できます。1枚につき−2点、最大2枚です。</li><li>全員で確認したら、部屋を作った人が地図を提出。制限時間になった場合も、その時点の配置で採点します。</li></ol><h3>位置を表すことば</h3><dl><dt>段</dt><dd>横に並んだ3マス。</dd><dt>列</dt><dd>縦に並んだ3マス。</dd><dt>隣接</dt><dd>上下または左右にぴったり接すること。斜めは含みません。</dd><dt>方角</dt><dd>北＝上、南＝下、東＝右、西＝左。</dd></dl><p class="callout">「北側の段」「西側の列」は、同じ列や段にある必要はありません。</p><h3>得点</h3><p>正しい場所1か所につき1点。全9か所正解でさらに3点。追加ヒントは1枚につき2点減点します。満点は12点です。</p><h3>話し合いの約束</h3><p>相手の話を最後まで聞く。分からないことは質問する。全員が発言できるように声をかける。星が付いた人が最初の進行役です。</p><p class="muted">通話機能は含まれません。Zoom・Teamsなどを併用してください。部屋主の画面を閉じると接続が切れます。学校や一部の通信環境では接続できない場合があります。再挑戦では正解の配置は変わりません。</p></div></dialog><noscript>このゲームではJavaScriptを有効にしてください。</noscript><script type="module">const localSessionStorage=(()=>{try{sessionStorage.setItem('nine-test','1');sessionStorage.removeItem('nine-test');return sessionStorage;}catch{const m=new Map();return {getItem:k=>m.get(k)||null,setItem:(k,v)=>m.set(k,v),removeItem:k=>m.delete(k)};}})();
+const CARDS = [
+  {id:'ren',name:'レンの家',icon:'🏠',kind:'home'},
+  {id:'kai',name:'カイの家',icon:'🏠',kind:'home'},
+  {id:'sora',name:'ソラの家',icon:'🏠',kind:'home'},
+  {id:'haru',name:'ハルの家',icon:'🏠',kind:'home'},
+  {id:'nao',name:'ナオの家',icon:'🏠',kind:'home'},
+  {id:'school',name:'学校',icon:'🏫',kind:'place'},
+  {id:'library',name:'図書館',icon:'📚',kind:'place'},
+  {id:'park',name:'公園',icon:'🌳',kind:'place'},
+  {id:'center',name:'相談センター',icon:'💬',kind:'place'},
+];
+const HINTS = [
+  'レンの家は学校より北（上）側の段にある。',
+  '図書館と公園は同じ列で、上下に隣接している。',
+  'ナオの家は学校より西（左）側の列にある。',
+  'ソラの家と相談センターは同じ列にあり、間にちょうど1マスある。',
+  'ソラの家はカイの家より西（左）側の列にある。',
+  'ハルの家は5番にある。',
+  'ナオの家と相談センターは同じ段で、左右に隣接している。',
+  'ソラの家とカイの家は同じ段にある。',
+  'カイの家とレンの家は同じ列で、上下に隣接している。',
+  '公園とハルの家は同じ段で、左右に隣接している。',
+];
+const SPECIALS = ['公園は4番にある。','ソラの家は2番にある。','相談センターは8番にある。'];
+const ANSWER = ['library','sora','kai','park','haru','ren','nao','center','school'];
+class GameError extends Error { constructor(message,status=400){super(message);this.status=status;} }
+function requireCondition(ok,msg,status=400){if(!ok)throw new GameError(msg,status);}
+function shuffled(items){
+  const a=[...items];for(let i=a.length-1;i>0;i--){const v=new Uint32Array(1);crypto.getRandomValues(v);const j=v[0]%(i+1);[a[i],a[j]]=[a[j],a[i]];}return a;
+}
+function playerName(s){requireCondition(typeof s==='string','名前を入力してください。');const n=s.trim();requireCondition(n.length>=1&&n.length<=20,'名前は1〜20文字にしてください。');return n;}
+function score(state){const correct=state.board.map((x,i)=>x===ANSWER[i]);const count=correct.filter(Boolean).length;return {correct,count,bonus:count===9?3:0,penalty:state.specials.length*2,total:count+(count===9?3:0)-state.specials.length*2,answer:ANSWER};}
+function publicState(state,token,now=Date.now()){
+  const me=state.players.find(p=>p.token===token);requireCondition(me,'この部屋に入り直してください。',401);
+  const result=state.phase==='finished'?score(state):null;
+  return {code:state.code,team:state.team,practice:state.practice,phase:state.phase,round:state.round,minutes:state.minutes,
+    deadline:state.deadline,serverNow:now,board:state.board,host:state.host,leader:state.leader,me:me.id,
+    players:state.players.map(p=>({id:p.id,name:p.name,hintCount:p.hints.length})),
+    hints:me.hints.map(i=>({id:i+1,text:HINTS[i]})),specials:state.specials.map(i=>({id:i+1,text:SPECIALS[i]})),
+    log:state.log.slice(-16),result,finishedReason:state.finishedReason||null};
+}
+function note(s,name,text){s.log.push({at:Date.now(),name,text});s.log=s.log.slice(-30);}
+function finishExpired(s,now=Date.now()){if(s.phase==='playing'&&s.deadline<=now){s.phase='finished';s.finishedReason='time';note(s,'進行','制限時間になりました。');return true;}return false;}
+function act(s,token,a,now=Date.now()){
+  const p=s.players.find(p=>p.token===token);requireCondition(p,'この部屋に入り直してください。',401);
+  const host=()=>requireCondition(p.id===s.host,'部屋を作った人だけが操作できます。',403);
+  const playing=()=>requireCondition(s.phase==='playing','現在は地図を操作できません。',409);
+  switch(a.type){
+    case 'start':{
+      host();requireCondition(s.phase==='lobby','すでにゲームが始まっています。',409);
+      requireCondition(s.practice||s.players.length>=2,'参加者が2人以上そろったら始められます。');
+      const mins=Number(a.minutes);requireCondition([5,10,15,20,30].includes(mins),'制限時間を選んでください。');
+      s.minutes=mins;s.deadline=now+mins*60000;s.phase='playing';s.round++;
+      s.leader=shuffled(s.players)[0].id;s.players.forEach(p=>p.hints=[]);
+      shuffled([...Array(10).keys()]).forEach((h,i)=>s.players[i%s.players.length].hints.push(h));
+      note(s,'進行','ゲームが始まりました。自分のヒントを声で伝えましょう。');break;
+    }
+    case 'move':{
+      playing();requireCondition(CARDS.some(c=>c.id===a.card),'カードを選んでください。');
+      requireCondition(a.to===null||(Number.isInteger(a.to)&&a.to>=0&&a.to<9),'置くマスを選んでください。');
+      const from=s.board.indexOf(a.card);
+      if(a.to===from)break;
+      if(a.to===null){if(from>=0)s.board[from]=null;}
+      else {const displaced=s.board[a.to];if(from>=0)s.board[from]=displaced;s.board[a.to]=a.card;}
+      note(s,p.name,CARDS.find(c=>c.id===a.card).name+(a.to===null?'を手元に戻しました。':'を'+(a.to+1)+'番に置きました。'));break;
+    }
+    case 'hint':{
+      playing();requireCondition(Number.isInteger(a.index)&&a.index>=0&&a.index<3,'ヒントを選んでください。');
+      requireCondition(!s.specials.includes(a.index),'このヒントは購入済みです。',409);
+      requireCondition(s.specials.length<2,'追加ヒントは2枚までです。',409);
+      requireCondition(a.agreed===true,'チームで相談してから購入してください。');
+      s.specials.push(a.index);note(s,p.name,'スペシャルヒント'+(a.index+1)+'を購入しました（−2点）。');break;
+    }
+    case 'finish':host();playing();s.phase='finished';s.finishedReason='submit';note(s,p.name,'地図を提出しました。');break;
+    case 'reset':host();requireCondition(s.phase==='finished','採点後にもう一度遊べます。',409);s.phase='lobby';s.board=Array(9).fill(null);s.specials=[];s.deadline=null;s.leader=null;s.finishedReason=null;s.players.forEach(p=>p.hints=[]);note(s,'進行','同じ部屋でもう一度遊ぶ準備ができました。');break;
+    case 'remove':host();requireCondition(s.phase==='lobby','待合室でのみ参加者を外せます。',409);requireCondition(a.player!==s.host,'部屋を作った人は外せません。');s.players=s.players.filter(p=>p.id!==a.player);break;
+    default:throw new GameError('その操作は利用できません。');
+  }
+  return s;
+}
+// Standalone HTML transport. The room owner's browser is authoritative.
+// Uses the same rules as the hosted Worker; no microphone or camera access.
+function installPeerAdapter(win){
+  let hostState=null,peer=null,peerReady=null,connection=null,connecting=null;
+  const waiting=new Map();const nativeFetch=win.fetch.bind(win);
+  const prefix='nineplaces-261215-';
+  const newPlayer=name=>({id:crypto.randomUUID(),token:crypto.randomUUID()+crypto.randomUUID(),name:playerName(name),hints:[]});
+  const response=(data,status=200)=>new Response(JSON.stringify(data),{status,headers:{'Content-Type':'application/json'}});
+  const persist=()=>{if(hostState)localSessionStorage.setItem('nine-peer-host',JSON.stringify(hostState));};
+  const transportError=()=>new GameError('部屋に接続できません。部屋主の画面が開いているか確認してください。学校などのネットワークでは接続できない場合があります。',503);
+  function loadLibrary(){return new Promise((resolve,reject)=>{if(win.Peer)return resolve();const script=win.document.createElement('script');const fail=()=>reject(new GameError('通信ライブラリを読み込めません。インターネット接続を確認してください。',503));const timer=setTimeout(fail,10000);script.src='https://unpkg.com/peerjs@1.5.5/dist/peerjs.min.js';script.onload=()=>{clearTimeout(timer);win.Peer?resolve():fail();};script.onerror=()=>{clearTimeout(timer);fail();};win.document.head.appendChild(script);});}
+  function wire(conn){conn.on('data',packet=>{
+    if(!packet||typeof packet!=='object')return;
+    if(packet.request&&hostState){let result;try{requireCondition(JSON.stringify(packet).length<=8192,'入力が長すぎます。');result=dispatch(packet.path,packet.data,packet.token);}catch(e){result={error:e.message,status:e.status||500};}conn.send({reply:packet.request,...result});}
+    if(packet.reply&&waiting.has(packet.reply)){const {resolve,timer}=waiting.get(packet.reply);clearTimeout(timer);waiting.delete(packet.reply);resolve(packet);}
+  });conn.on('error',()=>{});}
+  async function initPeer(id){
+    await loadLibrary();if(peer){peer.destroy();peer=null;}
+    peerReady=new Promise((resolve,reject)=>{
+      const p=new win.Peer(id||undefined,{secure:true,debug:0});peer=p;
+      const timer=setTimeout(()=>{p.destroy();reject(new GameError(id?'部屋を作成できませんでした。オンライン接続サーバーから応答がありません。公開URLから開き直してお試しください。':'オンライン接続サーバーから応答がありません。インターネット接続を確認してください。',503));},30000);
+      p.on('open',()=>{clearTimeout(timer);resolve(p);});
+      p.on('error',e=>{clearTimeout(timer);reject(new GameError(e.type==='unavailable-id'?'同じ部屋が別の画面で開いています。元の画面を使ってください。':e.type==='peer-unavailable'?'部屋が見つかりません。コードと部屋主の接続を確認してください。':'オンライン接続に失敗しました。通信環境を変えてお試しください。',503));});
+      p.on('connection',wire);p.on('disconnected',()=>{if(!p.destroyed)setTimeout(()=>{try{p.reconnect();}catch{}},1500);});
+    });return peerReady;
+  }
+  async function link(code){
+    if(connection?.open&&connection.peer===prefix+code)return connection;
+    if(connecting)return connecting;
+    connecting=(async()=>{
+      if(!peer||peer.destroyed)await initPeer();else if(peerReady)await peerReady;
+      const c=peer.connect(prefix+code,{serialization:'json',reliable:true});connection=c;wire(c);
+      await new Promise((resolve,reject)=>{const t=setTimeout(()=>{c.close();reject(transportError());},15000);c.on('open',()=>{clearTimeout(t);resolve();});c.on('error',()=>{clearTimeout(t);reject(transportError());});});return c;
+    })();try{return await connecting;}finally{connecting=null;}
+  }
+  function dispatch(path,data,token){
+    requireCondition(hostState,'部屋がありません。',404);
+    requireCondition(Date.now()<=hostState.expires,'部屋の有効期限が切れています。',404);
+    finishExpired(hostState);
+    let result;
+    if(path.endsWith('/join')){
+      requireCondition(hostState.phase==='lobby','ゲーム中です。待合室に戻ってから参加してください。',409);
+      requireCondition(!hostState.practice,'1人用テストには参加できません。');
+      requireCondition(hostState.players.length<6,'この部屋は6人で満員です。',409);
+      const p=newPlayer(data.name);hostState.players.push(p);result={token:p.token,state:publicState(hostState,p.token),cards:CARDS};
+    }else{
+      publicState(hostState,token);
+      if(data&&hostState.phase==='finished'&&data.type!=='reset'){
+        // Return the authoritative end state when a late action meets the timer.
+        if(hostState.finishedReason!=='time')act(hostState,token,data);
+      }else if(data)act(hostState,token,data);
+      result={state:publicState(hostState,token),cards:CARDS};
+    }
+    persist();return {data:result,status:200};
+  }
+  try{const saved=JSON.parse(localSessionStorage.getItem('nine-peer-host')||'null');if(saved&&saved.expires>Date.now())hostState=saved;}catch{}
+  let restored=false;
+  win.fetch=async function(path,options={}){
+    if(typeof path!=='string'||!path.startsWith('/api/'))return nativeFetch(path,options);
+    try{
+      const data=options.body?JSON.parse(options.body):null;const token=options.headers?.Authorization?.replace(/^Bearer /,'')||'';
+      if(path==='/api/rooms'){
+        const p=newPlayer(data.name);const bytes=new Uint8Array(8);crypto.getRandomValues(bytes);const chars='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';const code=[...bytes].map(b=>chars[b%chars.length]).join('');
+        if(!data.practice)await initPeer(prefix+code);
+        hostState={code,team:typeof data.team==='string'?data.team.trim().slice(0,30)||'みんなのチーム':'みんなのチーム',practice:data.practice===true,players:[p],host:p.id,leader:null,board:Array(9).fill(null),phase:'lobby',round:0,minutes:10,deadline:null,specials:[],log:[],expires:Date.now()+86400000};
+        restored=true;persist();return response({token:p.token,state:publicState(hostState,p.token),cards:CARDS},201);
+      }
+      const match=path.match(/^\/api\/rooms\/([A-Z2-9]{8})(?:\/join|\/action)?$/);requireCondition(match,'部屋コードが正しくありません。',404);const code=match[1];
+      if(hostState?.code===code){if(!restored&&!hostState.practice){await initPeer(prefix+code);restored=true;}const result=dispatch(path,data,token);return response(result.data,result.status);}
+      const c=await link(code);const id=crypto.randomUUID();
+      const result=await new Promise((resolve,reject)=>{
+        const timer=setTimeout(()=>{waiting.delete(id);reject(transportError());},10000);waiting.set(id,{resolve,timer});c.send({request:id,path,data,token});
+      });return response(result.error?{error:result.error}:result.data,result.status||200);
+    }catch(e){return response({error:e instanceof GameError?e.message:'通信に失敗しました。インターネット接続を確認してください。'},e.status||503);}
+  };
+}
+
+installPeerAdapter(window);
+const $=s=>document.querySelector(s);
+const app=$('#app');
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let state=null,cards=[],token='',code='',selected=null,tab='create',minutes=10,busy=false,lastSignature='',offset=0,polling=false,offline=false;
+const urlCode=new URL(location.href).searchParams.get('room')?.toUpperCase().replace(/[^A-Z2-9]/g,'').slice(0,8)||'';
+let stored;try{stored=JSON.parse(localSessionStorage.getItem('nine-places-session')||'null');}catch{}
+function toast(message,error=false){const t=$('#toast');t.textContent=message;t.hidden=false;t.classList.toggle('error',error);clearTimeout(toast.timer);toast.timer=setTimeout(()=>t.hidden=true,4200);}
+function connection(ok){offline=!ok;const e=$('#connection');e.classList.toggle('offline',!ok);e.textContent=!ok?'再接続しています…':state?'地図を共有中':'オンライン・テスト版';}
+async function api(path,data){
+  const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),12000);
+  try{const r=await fetch(path,{method:data?'POST':'GET',cache:'no-store',headers:{...(data?{'Content-Type':'application/json'}:{}),...(token?{Authorization:'Bearer '+token}:{})},...(data?{body:JSON.stringify(data)}:{}),signal:controller.signal});
+    const result=await r.json();if(!r.ok){const e=new Error(result.error||'通信に失敗しました。');e.status=r.status;throw e;}connection(true);return result;
+  }catch(e){if(!e.status)connection(false);throw e;}finally{clearTimeout(timeout);}
+}
+function accept(result,force=false){
+  state=result.state;cards=result.cards||cards;code=state.code;offset=state.serverNow-Date.now();
+  if(result.token){token=result.token;localSessionStorage.setItem('nine-places-session',JSON.stringify({code,token}));if(location.protocol!=='file:')history.replaceState({},'',location.pathname+'?room='+code);}
+  const {serverNow,...stable}=state;const signature=JSON.stringify(stable);
+  if(force||signature!==lastSignature){lastSignature=signature;renderRoom();}
+  connection(true);updateTimer();
+}
+async function sync(){if(!state||polling||busy)return;polling=true;try{accept(await api('/api/rooms/'+code));}catch(e){if(e.status===401||e.status===404){state=null;localSessionStorage.removeItem('nine-places-session');token='';renderLanding(e.message);}else connection(false);}finally{polling=false;}}
+async function action(data){if(busy)return;busy=true;app.setAttribute('aria-busy','true');try{accept(await api('/api/rooms/'+code+'/action',data),true);return true;}catch(e){toast(e.name==='AbortError'?'通信がタイムアウトしました。再接続後に状態を確認してください。':e.message,true);await sync();return false;}finally{busy=false;app.removeAttribute('aria-busy');}}
+function inviteURL(){const u=new URL(location.href);u.search='?room='+code;u.hash='';return u.href;}
+async function copyInvite(){try{await navigator.clipboard.writeText(inviteURL());toast('招待リンクをコピーしました。通話やチャットで送ってください。');}catch{const input=$('#inviteLink');if(input){input.focus();input.select();}toast('招待リンクを選択してコピーしてください。');}}
+function rules(){$('#rulesDialog').showModal();}
+$('#closeRules').onclick=()=>$('#rulesDialog').close();
+for(const d of document.querySelectorAll('dialog'))d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close('cancel');}});
+function confirmAction(title,text,button){return new Promise(resolve=>{const d=$('#confirmDialog');$('#confirmTitle').textContent=title;$('#confirmText').textContent=text;$('#confirmOk').textContent=button;d.returnValue='cancel';d.addEventListener('close',()=>resolve(d.returnValue==='ok'),{once:true});d.showModal();});}
+function renderLanding(error=''){
+  if(urlCode)tab='join';
+  app.innerHTML=`<section class="landing"><div class="intro"><p class="eyebrow">話して、つなげて、見つけよう。</p><h1>ひとりのヒントが、<br>みんなの地図になる。</h1><p class="lead">この町の9つの場所は、どこにある？<br>自分だけが知っている手がかりを声で伝えて、<br>チームでひとつの地図を完成させよう。</p><span class="badge">2〜6人で協力</span> <span class="badge">スマホ・パソコン対応</span><div class="mini-map" aria-hidden="true"><span>📚</span><span>?</span><span>🏠</span><span>🌳</span><span>✉</span><span>?</span><span>?</span><span>💬</span><span>🏫</span></div></div><div class="formcard"><div class="tabs" role="tablist" aria-label="参加方法"><button id="createTab" role="tab" aria-selected="${tab==='create'}" class="${tab==='create'?'active':''}">部屋をつくる</button><button id="joinTab" role="tab" aria-selected="${tab==='join'}" class="${tab==='join'?'active':''}">部屋に入る</button></div><form id="entryForm"><h2>${tab==='create'?'みんなを誘って、始めよう。':'同じ部屋に、集まろう。'}</h2><p class="muted">${tab==='create'?'1部屋が1チームです。作成後に招待リンクを共有できます。':'招待リンクを開くか、8文字の部屋コードを入力してください。'}</p><label for="playerName">あなたの名前</label><input id="playerName" name="name" maxlength="20" autocomplete="nickname" placeholder="呼ばれたい名前" required>${tab==='create'?'<label for="teamName">チーム名 <span class="muted">（任意）</span></label><input id="teamName" name="team" maxlength="30" placeholder="みんなのチーム">':`<label for="roomCode">部屋コード</label><input id="roomCode" name="code" maxlength="8" autocapitalize="characters" autocomplete="off" spellcheck="false" placeholder="例：ABCD2345" value="${esc(urlCode||code)}" required>`}<p id="entryError" class="formerror" ${error?'':'hidden'}>${esc(error)}</p><button class="full" id="entrySubmit">${tab==='create'?'部屋をつくる':'この部屋に参加する'}</button></form><div class="actions" style="margin-top:12px"><button class="textbutton" id="rulesButton">遊び方を見る</button>${tab==='create'?'<button class="textbutton" id="practiceButton">1人で操作テスト</button>':''}</div><p class="muted" style="margin:14px 0 0">オンライン接続にはインターネットが必要です。部屋主は画面を開いたままにしてください。Zoom・Teamsなどの通話をつないで遊んでください。画面共有はせず、自分のヒントを声で伝えます。</p></div><footer class="landingfoot"><span>自分だけのヒント</span><span>みんなで動かせる地図</span><span>満点は12点</span></footer></section>`;
+  $('#createTab').onclick=()=>{tab='create';if(location.protocol!=='file:')history.replaceState({},'',location.pathname);renderEntryTab();};
+  $('#joinTab').onclick=()=>{tab='join';renderEntryTab();};
+  $('#rulesButton').onclick=rules;
+  $('#entryForm').onsubmit=e=>{e.preventDefault();enter(false);};
+  if($('#practiceButton'))$('#practiceButton').onclick=()=>enter(true);
+}
+function renderEntryTab(){// Preserve the chosen tab even when an invite was originally opened.
+  const wanted=tab;const name=$('#playerName')?.value||'';const old=history.state;
+  if(wanted==='create'&&urlCode){location.href=location.href.split('?')[0];return;}
+  renderLanding();tab=wanted;if($('#playerName'))$('#playerName').value=name;
+}
+async function enter(practice){
+  if(busy)return;const name=$('#playerName').value.trim()||(practice?'テスター':'');
+  if(!name){$('#playerName').reportValidity();return;}
+  const enteredCode=($('#roomCode')?.value||'').toUpperCase().replace(/[\s-]/g,'');
+  if(tab==='join'&&!/^[A-Z2-9]{8}$/.test(enteredCode)){entryError('部屋コードを8文字で入力してください。');return;}
+  busy=true;$('#entrySubmit').disabled=true;const originalButtonText=$('#entrySubmit').textContent;$('#entrySubmit').textContent=tab==='join'?'部屋に接続しています…':'部屋を準備しています…';
+  try{token='';const result=tab==='join'?await api('/api/rooms/'+enteredCode+'/join',{name}):await api('/api/rooms',{name,team:$('#teamName')?.value||'',practice});accept(result,true);}catch(e){entryError(e.name==='AbortError'?'通信がタイムアウトしました。少し待ってからお試しください。':e.message);}finally{busy=false;if($('#entrySubmit')){$('#entrySubmit').disabled=false;$('#entrySubmit').textContent=originalButtonText;}}
+}
+function entryError(text){const e=$('#entryError');e.hidden=false;e.textContent=text;}
+function peopleList(removable=false){return `<ul class="players">${state.players.map(p=>`<li><span class="avatar">${esc(p.name.slice(0,1))}</span><span class="playername">${p.id===state.leader?'⭐ ':''}${esc(p.name)}${p.id===state.me?' <span class="muted">（あなた）</span>':''}${p.id===state.host?' <span class="badge">部屋主</span>':''}</span>${removable&&p.id!==state.host?`<button class="secondary small remove" data-id="${p.id}" aria-label="${esc(p.name)}を待合室から外す">外す</button>`:''}</li>`).join('')}</ul>`;}
+function renderRoom(){if(state.phase==='lobby')renderLobby();else renderGame();}
+function renderLobby(){
+  const isHost=state.me===state.host;
+  app.innerHTML=`<section class="lobby"><div class="lobbyheading"><div><p class="eyebrow">みんながそろうまで、ひとやすみ。</p><h1>${esc(state.team)}</h1><p class="muted">${state.practice?'1人用の操作テストです。全10枚の基本ヒントが表示されます。':'通話をつないで、参加者が集まるのを待ちましょう。'}</p></div><div><small class="muted">部屋コード</small><div class="roomcode">${esc(code)}</div></div></div><div class="lobbygrid"><section class="panel"><div class="headinfo"><h2>参加メンバー</h2><span class="badge">${state.players.length} / ${state.practice?1:6}人</span></div>${peopleList(isHost)}<p class="muted">${state.practice?'操作テストでは1人で開始できます。':'資料の想定は5〜6人。テスト用に2〜4人でも始められます。'}</p>${!state.practice?`<div class="invite"><h3>このリンクで招待</h3><input id="inviteLink" aria-label="招待リンク" readonly value="${esc(inviteURL())}"><button class="secondary full" id="copyInvite">招待リンクをコピー</button></div>`:''}<button class="textbutton" id="leave">部屋から出る</button></section><section class="panel"><h2>始める前に</h2><p>ヒントは、それぞれの画面に分けて配られます。<strong>自分の画面を見せずに、声で共有</strong>してください。</p><div class="callout">⭐ 最初の進行役は、スタート時にランダムで決まります。全員がヒントを話せるように声をかけてください。</div><p class="muted" style="margin-top:16px">5人なら2枚ずつ、6人なら4人に2枚・2人に1枚。少人数でも10枚すべてを分けます。</p><button id="rulesButton" class="textbutton">遊び方・位置のことばを確認する</button>${isHost?`<label for="minutes">制限時間</label><select id="minutes">${[5,10,15,20,30].map(n=>`<option value="${n}" ${n===minutes?'selected':''}>${n}分</option>`).join('')}</select><button class="full" id="start" ${!state.practice&&state.players.length<2?'disabled':''}>ヒントを配って始める</button>`:'<div class="callout" style="margin-top:20px">部屋を作った人のスタートを待っています。</div>'}<p class="muted" style="margin:16px 0 0">準備ができたら、全員に声をかけてから始めましょう。</p></section></div></section>`;
+  $('#rulesButton').onclick=rules;$('#leave').onclick=leave;
+  if($('#copyInvite'))$('#copyInvite').onclick=copyInvite;
+  if($('#minutes'))$('#minutes').onchange=e=>minutes=Number(e.target.value);
+  if($('#start'))$('#start').onclick=()=>action({type:'start',minutes});
+  document.querySelectorAll('.remove').forEach(b=>b.onclick=async()=>{const p=state.players.find(p=>p.id===b.dataset.id);if(await confirmAction('参加者を外しますか？',p.name+'さんを待合室から外します。招待リンクから再度参加できます。','外す'))action({type:'remove',player:p.id});});
+}
+function cardFor(id){return cards.find(c=>c.id===id);}
+function renderGame(){
+  const s=state,done=s.phase==='finished',isHost=s.me===s.host,me=s.players.find(p=>p.id===s.me),leader=s.players.find(p=>p.id===s.leader);
+  if(done)selected=null;
+  const placed=s.board.filter(Boolean).length;
+  app.innerHTML=`<section><div class="roomhead"><div><div class="headinfo"><h1>${esc(s.team)}</h1><span class="badge">${s.practice?'1人用テスト':done?'採点結果':'協力プレイ中'}</span></div><div class="muted">部屋 ${esc(code)} ・ ${s.players.length}人 ・ ${s.round}回目</div></div><div>${done?'<span class="badge">ゲーム終了</span>':'<div id="timer" class="timer" role="timer"></div><div class="timerlabel">残り時間</div>'}</div></div><div class="gamegrid"><aside class="hintpanel">${done?`<h2>おつかれさまでした！</h2><p>一人ひとりのヒントが、ひとつの地図につながりました。</p><p class="hintfoot">どんな伝え方が分かりやすかった？<br>認識が違ったとき、どう確かめた？</p>`:`<div class="leader"><span class="star">★</span><div><strong>${esc(leader?.name||'')}さんが最初の進行役</strong><br>みんなが話せるように声をかけよう。</div></div><h2>あなたのヒント <span class="badge">${me.hintCount}枚</span></h2><p class="muted">${esc(me.name)}さんだけに見えています。</p>${s.hints.map(h=>`<article class="hintcard"><div class="hintnum">HINT ${String(h.id).padStart(2,'0')}</div><p>${esc(h.text)}</p></article>`).join('')}<p class="hintfoot">画面を見せず、声で伝えよう。<br>誰かの話を聞いたら、自分の言葉で確かめてみよう。</p>`}</aside><section class="mapsection"><div class="maptoolbar"><h2>${done?'みんなでつくった地図':'町の地図'} <span class="badge">${placed} / 9</span></h2><div class="compass"><span class="north">北（上）</span><br>西（左）　　東（右）</div></div><div class="board" aria-label="3行3列の共有地図">${s.board.map((id,i)=>{const c=cardFor(id),correct=done&&s.result.correct[i],answer=done?cardFor(s.result.answer[i]):null;return `<button class="cell ${id?'filled':''} ${id&&selected===id?'selected':''} ${done?(correct?'correct':'incorrect'):''}" data-cell="${i}" aria-label="${i+1}番 ${c?esc(c.name):'空きマス'}${done?(correct?' 正解':' 正解は'+esc(answer.name)):''}" ${done?'disabled':''}><span class="cellnum">${i+1}</span>${done?`<span class="mark">${correct?'○':'×'}</span>`:''}${c?`<span class="cellicon" aria-hidden="true">${c.icon}</span><span class="cellname">${esc(c.name)}</span>`:'<span class="emptytext">ここに置く</span>'}${done&&!correct?`<span class="answername">正解：${esc(answer.name)}</span>`:''}</button>`;}).join('')}</div><div class="compass" style="margin-top:8px">南（下）</div>${done?'':`<div class="selectionbar"><span>${selected?`<strong>${esc(cardFor(selected).name)}</strong> を置くマスを押してください`:'カードを選んで、マスを押して配置'}</span>${selected?'<button class="secondary" id="cancelSelection">選択を解除</button>':''}</div><div class="tray" aria-label="まだ置いていないカード">${cards.filter(c=>!s.board.includes(c.id)).map(c=>`<button class="card ${selected===c.id?'selected':''}" data-card="${c.id}" aria-pressed="${selected===c.id}"><span class="cellicon" aria-hidden="true">${c.icon}</span><span class="cellname">${esc(c.name)}</span></button>`).join('')}</div>${selected&&s.board.includes(selected)?'<button id="unplace" class="textbutton">選んだカードを地図から戻す</button>':''}`}<div class="glossary"><p><strong>段</strong>＝横の3マス　 <strong>列</strong>＝縦の3マス<br><strong>隣接</strong>＝上下・左右に接する（斜めは含まない）</p><p>「北側の段」「西側の列」は、同じ列・段にある必要はありません。</p></div><div class="footactions">${done?`<p>${s.finishedReason==='time'?'制限時間になったため、自動で採点しました。':'提出時点の地図で採点しました。'}</p>${isHost?'<button id="reset">同じ部屋でもう一度</button>':'<p>部屋主が待合室に戻すと、もう一度遊べます。</p>'}`:`<p>置いてあるカードも選んで動かせます。<br>別のカードがあるマスに置くと入れ替わります。</p>${isHost?'<button id="finish">地図を提出する</button>':''}`}</div></section><aside class="rightside">${done?`<section class="scorebox"><p class="resulttitle">${s.result.count===9?'地図が完成しました！':'今回の結果'}</p><div class="score">${s.result.total}<small> / 12点</small></div><div class="scorebreakdown">正解 ${s.result.count}か所：${s.result.count}点<br>全問正解ボーナス：${s.result.bonus}点<br>ヒント ${s.specials.length}枚：−${s.result.penalty}点</div></section>`:''}<section class="panel sidepanel"><h2>スペシャルヒント</h2><p class="muted">チームで相談してから購入。<br>1枚 −2点 ／ 最大2枚</p><div class="hintbuttons">${[1,2,3].map(n=>{const h=s.specials.find(h=>h.id===n);return `<button class="${h?'':'secondary'} buyhint" data-hint="${n-1}" ${done||h||s.specials.length>=2?'disabled':''}>${h?'購入済':n+'番'}</button>`;}).join('')}</div>${s.specials.map(h=>`<div class="special"><strong>スペシャルヒント ${h.id}</strong>${esc(h.text)}</div>`).join('')}<p class="muted" style="margin:12px 0 0">使用 ${s.specials.length} / 2枚 ・ 減点 ${s.specials.length*2}点</p></section><section class="panel sidepanel"><h2>いっしょに考える仲間</h2>${peopleList()}<button class="textbutton" id="rulesButton">遊び方・ことばの確認</button><details class="details"><summary>地図の操作履歴</summary><ul class="activity">${[...s.log].reverse().map(l=>`<li><b>${esc(l.name)}</b> ${esc(l.text)}</li>`).join('')}</ul></details></section></aside></div></section>`;
+  $('#rulesButton').onclick=rules;
+  document.querySelectorAll('[data-card]').forEach(b=>b.onclick=()=>{selected=selected===b.dataset.card?null:b.dataset.card;renderGame();updateTimer();});
+  document.querySelectorAll('[data-cell]').forEach(b=>b.onclick=async()=>{if(busy)return;const to=Number(b.dataset.cell);if(selected){const card=selected;selected=null;const ok=await action({type:'move',card,to});if(!ok){selected=card;renderGame();}}else if(s.board[to]){selected=s.board[to];renderGame();updateTimer();}});
+  if($('#cancelSelection'))$('#cancelSelection').onclick=()=>{selected=null;renderGame();updateTimer();};
+  if($('#unplace'))$('#unplace').onclick=()=>{const card=selected;selected=null;action({type:'move',card,to:null});};
+  document.querySelectorAll('.buyhint').forEach(b=>b.onclick=async()=>{const index=Number(b.dataset.hint);if(await confirmAction('チームで相談しましたか？','スペシャルヒント'+(index+1)+'を購入すると2点減点されます。購入後は取り消せません。\nチーム全員で相談してから進めてください。','相談したので購入する'))action({type:'hint',index,agreed:true});});
+  if($('#finish'))$('#finish').onclick=async()=>{if(await confirmAction('この地図を提出しますか？',(placed<9?'まだ空いているマスがあります。\n':'')+'提出すると全員のゲームが終了し、採点されます。チーム全員で確認してください。','提出して採点する'))action({type:'finish'});};
+  if($('#reset'))$('#reset').onclick=async()=>{if(await confirmAction('同じ部屋でもう一度遊ぶ','地図と追加ヒントをリセットして、全員を待合室に戻します。\n正解の配置は今回と同じです。','待合室に戻る'))action({type:'reset'});};
+  updateTimer();
+}
+function updateTimer(){const e=$('#timer');if(!e||!state?.deadline)return;const sec=Math.max(0,Math.ceil((state.deadline-Date.now()-offset)/1000));e.textContent=String(Math.floor(sec/60)).padStart(2,'0')+':'+String(sec%60).padStart(2,'0');e.classList.toggle('urgent',sec<=60);if(sec===0&&!polling&&!busy)sync();}
+async function leave(){if(await confirmAction('部屋から出ますか？','この画面を閉じます。参加メンバーの一覧から外す場合は、部屋主に操作してもらってください。','部屋から出る')){localSessionStorage.removeItem('nine-places-session');location.href=location.href.split('?')[0];}}
+setInterval(()=>{if(!document.hidden)sync();},1200);setInterval(updateTimer,500);document.addEventListener('visibilitychange',()=>{if(!document.hidden)sync();});window.addEventListener('online',sync);
+if(stored&&(!urlCode||urlCode===stored.code)){
+  token=stored.token;code=stored.code;app.innerHTML='<p class="loading">部屋に再接続しています…</p>';
+  try{accept(await api('/api/rooms/'+code),true);}catch(e){token='';renderLanding(e.status?e.message:'通信できません。ページを再読み込みしてお試しください。');}
+}else renderLanding();
+</script></body></html>
